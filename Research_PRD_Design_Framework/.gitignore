@@ -1,0 +1,11 @@
+# Framework-level ignores
+
+projects/*
+!projects/_template/
+!projects/_template/**
+
+skill-tests/reports/*.json
+
+__pycache__/
+*.pyc
+.DS_Store
